@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme
+{
+  --font-sans: "Poppins", system-ui, -apple-system, sans-serif;
+  --color-brand-primary: #0f766e;
+  --color-brand-primary-hover: #115e59;
+  --color-brand-accent: #f59e0b;
+  --color-surface-card: #ffffff;
+  --color-ink-main: #0f172a;
+  --color-ink-muted: #64748b;
+}
